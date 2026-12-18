@@ -19,8 +19,17 @@ Projets d’applications et d’outils pour l’écosystème Android.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Les applications et outils de développement prévus ne sont pas implémentés
+dans ce dépôt. Le contenu disponible est un guide d’évaluation de logiciels
+Android libres, sans APK redistribué.
+
+## Guide pratique
+- [Évaluer une application avec F-Droid](TUTORIEL.md)
+- [Fiche d’évaluation d’application](docs/fiche-evaluation-application.md)
+
+La licence du client F-Droid ne s’applique pas automatiquement aux
+applications du catalogue.
 
 ## Classement et suivi
 
